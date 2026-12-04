@@ -58,3 +58,22 @@ footer.wp-block-template-part a {
   color: #FFF44F !important;
   font-weight: 700;
 }
+
+/* Large SpongeBob-themed circular hero image */
+.spongebob-circle-hero {
+  display: flex;
+  justify-content: center;
+  margin: 2rem auto;
+}
+
+.spongebob-circle-hero img {
+  width: 320px;
+  height: 320px;
+  max-width: 85vw;
+  max-height: 85vw;
+  object-fit: cover;
+  border-radius: 50% !important;
+  border: 6px solid #1E293B;
+  box-shadow: 10px 10px 0px #00A8B5, 0 0 0 6px #FFFDF0;
+  background-color: #FFFDF0;
+}
