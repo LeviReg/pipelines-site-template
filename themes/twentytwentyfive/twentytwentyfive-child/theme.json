@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "sponge-yellow",
+          "color": "#FFF44F",
+          "name": "Sponge Yellow"
+        },
+        {
+          "slug": "lagoon-teal",
+          "color": "#00A8B5",
+          "name": "Goo Lagoon Teal"
+        },
+        {
+          "slug": "patrick-pink",
+          "color": "#FF8DA1",
+          "name": "Patrick Pink"
+        },
+        {
+          "slug": "krabby-brown",
+          "color": "#6B3E26",
+          "name": "Krabby Brown"
+        },
+        {
+          "slug": "deep-outline",
+          "color": "#1E293B",
+          "name": "Cartoon Outline"
+        },
+        {
+          "slug": "sand-white",
+          "color": "#FFFDF0",
+          "name": "Sandy Cream"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--sponge-yellow)",
+      "text": "var(--wp--preset--color--deep-outline)"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var(--wp--preset--color--krabby-brown)"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--patrick-pink)",
+          "text": "var(--wp--preset--color--deep-outline)"
+        },
+        "border": {
+          "radius": "14px"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--lagoon-teal)"
+        }
+      }
+    }
+  }
+}

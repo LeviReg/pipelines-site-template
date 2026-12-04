@@ -1,0 +1,60 @@
+/*
+Theme Name: Bikini Bottom (Twenty Twenty-Five Child)
+Template: twentytwentyfive
+Description: A SpongeBob-inspired child theme for Twenty Twenty-Five.
+Version: 1.0
+*/
+
+/* Subtle sponge-pore pattern on the main background */
+body {
+  background-color: #FFF44F;
+  background-image:
+    radial-gradient(#D4C300 12%, transparent 13%),
+    radial-gradient(#E5D400 8%, transparent 9%);
+  background-size: 60px 60px;
+  background-position: 0 0, 30px 30px;
+}
+
+/* White/Sandy content cards with bold cartoon outlines */
+.wp-block-group.is-style-card,
+.wp-block-post,
+.wp-block-query li {
+  background-color: #FFFDF0;
+  border: 3px solid #1E293B;
+  border-radius: 20px;
+  box-shadow: 6px 6px 0px #00A8B5;
+  padding: 1.5rem;
+}
+
+/* Chunky cartoon buttons */
+.wp-block-button__link {
+  border: 3px solid #1E293B !important;
+  box-shadow: 4px 4px 0px #1E293B;
+  font-weight: 800;
+  text-transform: uppercase;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.wp-block-button__link:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #1E293B;
+}
+
+/* Ocean-blue header and footer bars */
+header.wp-block-template-part,
+footer.wp-block-template-part {
+  background-color: #00A8B5;
+  color: #FFFFFF;
+  border-bottom: 4px solid #1E293B;
+}
+
+footer.wp-block-template-part {
+  border-top: 4px solid #1E293B;
+  border-bottom: none;
+}
+
+header.wp-block-template-part a,
+footer.wp-block-template-part a {
+  color: #FFF44F !important;
+  font-weight: 700;
+}
