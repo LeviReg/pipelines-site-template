@@ -2,7 +2,7 @@
 Theme Name: Bikini Bottom (Twenty Twenty-Five Child)
 Template: twentytwentyfive
 Description: A SpongeBob-inspired child theme for Twenty Twenty-Five.
-Version: 1.0
+Version: 1.2
 */
 
 /* Subtle sponge-pore pattern on the main background */
@@ -60,29 +60,29 @@ footer.wp-block-template-part a {
 }
 
 /* Center the figure container and the circular image inside it */
-figure.spongebob-circle-hero,
+main .wp-block-image,
 .spongebob-circle-hero {
   display: flex !important;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   width: 100% !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
+  margin: 2rem auto !important;
   float: none !important;
   text-align: center;
 }
 
+main .wp-block-image img,
 .spongebob-circle-hero img {
-  display: block;
-  margin: 0 auto;
-  width: 320px;
-  height: 320px;
-  max-width: 85vw;
-  max-height: 85vw;
-  object-fit: cover;
+  display: block !important;
+  margin: 0 auto !important;
+  width: 320px !important;
+  height: 320px !important;
+  max-width: 85vw !important;
+  max-height: 85vw !important;
+  object-fit: cover !important;
   border-radius: 50% !important;
-  border: 6px solid #1E293B;
-  box-shadow: 10px 10px 0px #00A8B5, 0 0 0 6px #FFFDF0;
+  border: 6px solid #1E293B !important;
+  box-shadow: 10px 10px 0px #00A8B5, 0 0 0 6px #FFFDF0 !important;
   background-color: #FFFDF0;
 }
