@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<phpunit
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/9.6/phpunit.xsd"
+	bootstrap="tests/bootstrap.php"
+	colors="true"
+	stopOnFailure="false"
+	beStrictAboutOutputDuringTests="true"
+	beStrictAboutTestsThatDoNotTestAnything="true"
+	verbose="true">
+
+	<php>
+		<env name="WPE_CHATBOT_TEST_AUTH_ABSENT" value="1"/>
+	</php>
+
+	<testsuites>
+		<testsuite name="WPE AI Chatbot Auth Absent">
+			<file>tests/AuthAbsentBehaviorTest.php</file>
+		</testsuite>
+	</testsuites>
+</phpunit>

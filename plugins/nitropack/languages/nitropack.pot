@@ -1,0 +1,1990 @@
+# Copyright (C) 2026 NitroPack Inc.
+# This file is distributed under the GPL2.
+msgid ""
+msgstr ""
+"Project-Id-Version: NitroPack 1.20.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nitropack\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T11:47:47+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: nitropack\n"
+
+#. Plugin Name of the plugin
+#: main.php
+msgid "NitroPack"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: main.php
+msgid "https://nitropack.io/platform/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: main.php
+msgid "Automatic optimization for site speed and Core Web Vitals. Use 35+ features, including Caching, image optimization, critical CSS, and Cloudflare CDN."
+msgstr ""
+
+#. Author of the plugin
+#: main.php
+msgid "NitroPack Inc."
+msgstr ""
+
+#. Author URI of the plugin
+#: main.php
+msgid "https://nitropack.io/"
+msgstr ""
+
+#: classes/Feature/AjaxShortcodes.php:193
+#: classes/Feature/AjaxShortcodes.php:198
+msgid "Security check"
+msgstr ""
+
+#: classes/Integration/Plugin/AdvancedMathCaptcha.php:316
+msgid "Invalid request."
+msgstr ""
+
+#: classes/WordPress/Abilities.php:38
+msgid "Performance"
+msgstr ""
+
+#: classes/WordPress/Abilities.php:39
+msgid "Abilities that manage caching, optimization, and site performance."
+msgstr ""
+
+#: classes/WordPress/Abilities/AbstractGroup.php:139
+#: classes/WordPress/Abilities/ExcludedUrls.php:284
+msgid "NitroPack is not connected."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:32
+#: classes/WordPress/Settings/PurgeCache.php:295
+msgid "Purge Cache"
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:33
+msgid "Purge the entire NitroPack cache. All cached pages are deleted immediately and must be rebuilt. Use for changes made outside WordPress hooks."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:59
+msgid "Invalidate Cache (Mark as Stale)"
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:60
+msgid "Mark the entire NitroPack cache as stale. Pages continue serving the existing cached version until re-requested, then rebuild. Preferred over a full purge in most cases. The stale files stay on disk until rebuilt, so check-url-cache keeps reporting is_cached true afterwards; do not treat that as a failure or escalate to purge-cache."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:86
+msgid "Purge URL Cache"
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:87
+msgid "Purge the NitroPack cache of a single URL. The cached page is deleted and rebuilt on the next request."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:114
+msgid "Invalidate URL Cache (Mark as Stale)"
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:115
+msgid "Mark the NitroPack cache of a single URL as stale. The page keeps serving its cached version until it is re-requested, then rebuilds."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:161
+msgid "Check URL Cache Status"
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:162
+msgid "Check whether a specific URL currently has an active NitroPack cache entry on this server. Invalidated (stale) pages stay on disk until rebuilt, so this can still report true right after invalidate-cache or invalidate-url; that does not mean the invalidation failed. Do not escalate to a purge because of it."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:203
+msgid "Get Cached URLs"
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:204
+msgid "List the URLs NitroPack tracks, with their cache variation, last optimization time and status code. Use it to audit the cache or check whether a page was warmed (filter with search). A status code other than 200 explains why a page is not cached. Results are paginated."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:315
+#: classes/WordPress/Abilities/Cache.php:331
+#: classes/WordPress/Abilities/Cache.php:347
+#: classes/WordPress/Abilities/ExcludedUrls.php:270
+msgid "The URL does not belong to this site."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:421
+msgid "Optimization skipped because an X-Nitro-Disabled header was detected."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:422
+msgid "Optimization skipped because an X-Nitro-Cache:Hit header was detected."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:423
+msgid "Optimization skipped because the response was empty."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:424
+msgid "Optimization skipped because an \"Old Browser\" screen was detected."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:425
+msgid "Optimization skipped because the page was detected as an AMP document."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:426
+msgid "Optimization skipped because the page is already optimized by NitroPack."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:427
+msgid "Optimization skipped because a third-party caching system was detected."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:428
+msgid "Optimization skipped because a redirect via the Location header was detected."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:429
+msgid "Unknown error."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:430
+msgid "Connecting to the server timed out."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:431
+msgid "Reading the response timed out."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:432
+msgid "Optimization skipped because the service is disabled for this site."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:433
+msgid "The URL does not match the rules for enabled or disabled optimized URLs."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:434
+msgid "Generating critical CSS can fail if there is invalid CSS on the page."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:435
+msgid "Cloudflare Rocket Loader was detected. It conflicts with NitroPack and should be disabled."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:436
+msgid "Optimization skipped because an X-Nitro-Expires header pointing to a moment in the past was detected."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:437
+msgid "Imunify360 was detected. NitroPack IPs must be allowlisted to avoid this error."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:438
+msgid "The page is not HTML."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:439
+msgid "Optimization skipped because removing unused CSS did not succeed. Purge this URL's cache to try again."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:440
+msgid "The page source is too big."
+msgstr ""
+
+#: classes/WordPress/Abilities/Cache.php:441
+msgid "The page TTL is too low (under 5 minutes)."
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:27
+msgid "Get Excluded URLs"
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:28
+msgid "Read the page URLs excluded from NitroPack optimization and caching, and whether the feature is enabled."
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:54
+msgid "Exclude a URL"
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:55
+msgid "Exclude a page URL or URL pattern from NitroPack optimization and caching. Use this when asked to exclude a page or URL. Does not change whether URL exclusion is enabled: if the result has enabled=false, the URL is saved but not yet applied, so ask the user whether to enable it and call set-excluded-urls-enabled if they agree. Nothing is changed if the URL is already excluded."
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:89
+msgid "Remove an Excluded URL"
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:90
+msgid "Stop excluding a page URL or URL pattern from NitroPack optimization and caching. Other excluded URLs are left untouched. Succeeds with removed=0 if the URL was not excluded."
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:116
+msgid "Enable or Disable URL Exclusion"
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:117
+msgid "Turn the NitroPack excluded URLs feature on or off. Excluded page URLs only apply while it is on. Enabling it changes site behavior, so confirm with the user first."
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:203
+msgid "URL exclusion is OFF, so this URL is saved but not excluded yet. Ask the user: \"URL exclusion is not enabled and your URL won't be excluded, do you want to enable it?\" If they agree, call nitropack/set-excluded-urls-enabled with enabled=true."
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:265
+msgid "The URL must not be empty."
+msgstr ""
+
+#: classes/WordPress/Abilities/ExcludedUrls.php:295
+msgid "The excluded URLs are missing from the NitroPack configuration."
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:41
+msgid "Get Exclusion Rules"
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:42
+msgid "Read the current NitroPack resource exclusion rules (scripts, styles, fonts, images). Each rule keeps resources matching a pattern from being optimized, optionally limited to a device and a resource type. To exclude a page URL, use the excluded URL abilities instead."
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:69
+msgid "Add Exclusion Rule"
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:70
+msgid "Add a NitroPack resource exclusion rule. resource_type is one of any, css, js, font or image (default any). Do not use it to exclude a page URL; use add-excluded-url for that. Do not use * as the pattern: it matches every resource of the type and is rejected. Existing rules are left untouched. If an identical rule (same pattern, device and resource type) already exists, nothing is changed. The Excludes feature is turned on as well, because its current state cannot be read and rules only take effect while it is on. (add-excluded-url behaves differently: its state can be read, so it does not turn the feature on and instead reports the state.)"
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:106
+msgid "Remove Exclusion Rule"
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:107
+msgid "Remove a NitroPack exclusion rule identified by its pattern, device and resource type (any, css, js, font or image). Other rules are left untouched. Succeeds with removed=0 if no such rule exists."
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:138
+msgid "Enable or Disable Resource Exclusions"
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:139
+msgid "Turn the NitroPack Excludes feature on or off. Exclusion rules for scripts, styles, fonts and images only take effect while it is on. Enabling it changes site behavior, so confirm with the user first."
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:360
+msgid "The pattern must not be empty."
+msgstr ""
+
+#: classes/WordPress/Abilities/Excludes.php:364
+msgid "A bare wildcard would exclude every resource of this type from optimization. Use nitropack/set-excludes-enabled with enabled=false to turn all exclusions off, or give a more specific pattern."
+msgstr ""
+
+#: classes/WordPress/Abilities/OptimizationMode.php:30
+msgid "Get Optimization Mode"
+msgstr ""
+
+#: classes/WordPress/Abilities/OptimizationMode.php:31
+msgid "Read the current NitroPack optimization level. Returns the selected mode and all available modes with descriptions. current_mode is \"custom\" when settings were changed manually in the NitroPack app; it can only be read, never set with nitropack/set-optimization-mode."
+msgstr ""
+
+#: classes/WordPress/Abilities/OptimizationMode.php:61
+msgid "Set Optimization Mode"
+msgstr ""
+
+#: classes/WordPress/Abilities/OptimizationMode.php:62
+msgid "Change the NitroPack optimization level. Always call nitropack/get-optimization-mode first to see available modes. The \"custom\" mode cannot be set; choosing a preset replaces custom settings. Confirm the change with the user before applying. Changing the mode does not purge the cache: the response has cache_invalidated=false and a recommended_action; after confirming with the user, call nitropack/invalidate-cache to apply the new mode to pages that are already cached. A mode that is not offered on this site or plan is rejected with an HTTP 4xx error (code nitropack_mode_unavailable) and nothing changes."
+msgstr ""
+
+#: classes/WordPress/Abilities/OptimizationMode.php:158
+msgid "This optimization mode is not available on the current plan."
+msgstr ""
+
+#: classes/WordPress/Abilities/SafeMode.php:30
+msgid "Get Safe Mode Status"
+msgstr ""
+
+#: classes/WordPress/Abilities/SafeMode.php:31
+msgid "Check whether NitroPack safe mode (test mode) is currently enabled. When enabled, optimizations are only served to visitors who append ?testnitro to the URL."
+msgstr ""
+
+#: classes/WordPress/Abilities/SafeMode.php:57
+msgid "Enable or Disable Safe Mode"
+msgstr ""
+
+#: classes/WordPress/Abilities/SafeMode.php:58
+msgid "Enable or disable NitroPack safe mode (test mode). Useful for agent-led troubleshooting. When enabled, optimizations are only served to visitors who append ?testnitro to the URL."
+msgstr ""
+
+#: classes/WordPress/Abilities/Stats.php:27
+msgid "Get Cache Stats"
+msgstr ""
+
+#: classes/WordPress/Abilities/Stats.php:28
+msgid "Read how much storage NitroPack uses, how many bytes optimization has saved, how many optimization requests the plan has consumed and how many URLs NitroPack tracks. Use it to report on the value NitroPack delivers or to diagnose a slow site. The API does not expose a cache hit counter."
+msgstr ""
+
+#: classes/WordPress/Abilities/Tags.php:34
+msgid "Get Cache Tags"
+msgstr ""
+
+#: classes/WordPress/Abilities/Tags.php:35
+msgid "List cache tags. With a url, returns the tags of that URL. Without one, returns the distinct tags found across the site's tracked URLs (the NitroPack API has no site-wide tag list, so up to 2500 URLs are scanned and truncated=true is returned if there are more). Tags look like post:<id>, author:<id>, tax:<term_taxonomy_id>, taxpost:<term_taxonomy_id>:<id>, pageType:home and pageType:archive."
+msgstr ""
+
+#: classes/WordPress/Abilities/Tags.php:77
+msgid "Purge Cache by Tag"
+msgstr ""
+
+#: classes/WordPress/Abilities/Tags.php:78
+msgid "Purge the cache of all URLs carrying a tag, leaving the rest of the site cached. Call nitropack/get-tags first to find valid tags. Wildcards are not supported: tax:<id> clears only the term archive page, so to clear a category and its posts also purge the post:<id> or taxpost:<term_taxonomy_id>:<id> tags of those posts."
+msgstr ""
+
+#: classes/WordPress/Abilities/Tags.php:158
+msgid "Tag names may only contain letters, digits and colons. Hyphens, underscores and spaces are stored as colons, so use black:friday instead of black-friday."
+msgstr ""
+
+#: classes/WordPress/Abilities/Tags.php:163
+msgid "Failed to purge the cache for this tag."
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:31
+msgid "Estimate Cache Warmup"
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:32
+msgid "Estimate how many URLs a cache warmup would cover with the current warmup settings (homepage and sitemap). The estimate is computed asynchronously: if status is pending, call again with the returned estimation_id. The NitroPack API does not report how long a warmup takes."
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:75
+msgid "Run Cache Warmup"
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:76
+msgid "Start a cache warmup run now, without changing whether warmup is enabled. Useful after a full purge or a migration. Warmup must already be enabled (see nitropack/set-cache-warmup). Without urls, the configured homepage or sitemap is warmed; with urls, only those pages of this site."
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:122
+msgid "Get Cache Warmup Stats"
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:123
+msgid "Read the current cache warmup progress and statistics, including whether warmup is enabled and how many pages have been warmed."
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:153
+msgid "Enable or Disable Cache Warmup"
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:154
+msgid "Enable or disable NitroPack cache warmup. This ability is called with the HTTP DELETE method for every call, including enabling, because disabling is destructive and the Abilities API ties the method to that annotation; POST is rejected with 405. When enabling, the warmup sitemap is set to sitemap_url, or detected automatically (SEO plugin or WordPress sitemap) if omitted; if nothing is detected the current sitemap is kept. You can optionally trigger a warmup run immediately. To only change the sitemap of an enabled warmup, call it with enabled=true, sitemap_url and run_warmup=false. Disabling also resets warmup history on the NitroPack server, which cannot be restored; confirm with the user first."
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:223
+msgid "Warmup estimation could not be started."
+msgstr ""
+
+#. translators: %s: URL
+#: classes/WordPress/Abilities/Warmup.php:262
+#, php-format
+msgid "The URL does not belong to this site: %s"
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:269
+msgid "Cache warmup is disabled. Enable it with nitropack/set-cache-warmup first."
+msgstr ""
+
+#: classes/WordPress/Abilities/Warmup.php:319
+msgid "The sitemap URL does not belong to this site."
+msgstr ""
+
+#: classes/WordPress/Admin.php:72
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: classes/WordPress/Admin.php:176
+#: functions.php:1036
+msgid "Something went wrong."
+msgstr ""
+
+#: classes/WordPress/Admin.php:177
+#: functions.php:1034
+msgid "Settings updated."
+msgstr ""
+
+#: classes/WordPress/Admin.php:212
+#: classes/WordPress/Settings/OptimizationLevel.php:339
+msgid "Select Mode"
+msgstr ""
+
+#: classes/WordPress/Admin.php:213
+#: classes/WordPress/Settings/OptimizationLevel.php:236
+#: classes/WordPress/Settings/OptimizationLevel.php:329
+msgid "Active Mode"
+msgstr ""
+
+#: classes/WordPress/Admin.php:214
+msgid "Switching Optimization Mode."
+msgstr ""
+
+#: classes/WordPress/Admin.php:215
+#: classes/WordPress/Admin.php:236
+msgid "Estimating optimizations usage"
+msgstr ""
+
+#: classes/WordPress/Admin.php:239
+msgid "Testing current compression status"
+msgstr ""
+
+#: classes/WordPress/Admin.php:240
+msgid "Compression is already enabled on your server! There is no need to enable it in NitroPack."
+msgstr ""
+
+#: classes/WordPress/Admin.php:241
+msgid "No compression was detected! We will now enable it in NitroPack."
+msgstr ""
+
+#: classes/WordPress/Admin.php:242
+msgid "Could not determine compression status automatically. Please configure it manually."
+msgstr ""
+
+#: classes/WordPress/Admin.php:256
+msgid "Please select at least one of the report options."
+msgstr ""
+
+#: classes/WordPress/Admin.php:257
+msgid "Report generated successfully."
+msgstr ""
+
+#: classes/WordPress/Admin.php:258
+msgid "Response is empty. Report generation failed."
+msgstr ""
+
+#: classes/WordPress/Admin.php:259
+msgid "There was an error while generating the report."
+msgstr ""
+
+#: classes/WordPress/Admin.php:290
+msgid "Working..."
+msgstr ""
+
+#: classes/WordPress/Admin.php:291
+msgid "Success."
+msgstr ""
+
+#: classes/WordPress/Admin.php:292
+msgid "Error."
+msgstr ""
+
+#: classes/WordPress/Admin.php:345
+msgid "Connect NitroPack&nbsp;&nbsp;"
+msgstr ""
+
+#: classes/WordPress/Admin.php:377
+#: classes/WordPress/Notifications/Notifications.php:310
+msgid "Settings"
+msgstr ""
+
+#: classes/WordPress/Admin.php:389
+msgid "Purge Entire Cache"
+msgstr ""
+
+#: classes/WordPress/Admin.php:400
+msgid "Invalidate Entire Cache"
+msgstr ""
+
+#: classes/WordPress/Admin.php:414
+msgid "Purge Current Page"
+msgstr ""
+
+#: classes/WordPress/Admin.php:426
+msgid "Invalidate Current Page"
+msgstr ""
+
+#: classes/WordPress/Connect.php:68
+msgid "Connected"
+msgstr ""
+
+#: classes/WordPress/Connect.php:75
+msgid "Permission Error: "
+msgstr ""
+
+#: classes/WordPress/Connect.php:78
+msgid "Error while fetching remote config: "
+msgstr ""
+
+#: classes/WordPress/Connect.php:81
+msgid "Can't establish connection with NitroPack's servers"
+msgstr ""
+
+#: classes/WordPress/Connect.php:84
+msgid "Incorrect API credentials. Please make sure that you copied them correctly and try again."
+msgstr ""
+
+#: classes/WordPress/Connect.php:106
+#: classes/WordPress/Connect.php:114
+msgid "Invalid API key or API secret key value"
+msgstr ""
+
+#: classes/WordPress/Connect.php:125
+msgid "Error when trying to communicate with NitroPack's servers. Please try again in a few minutes. If the issue persists, please"
+msgstr ""
+
+#: classes/WordPress/Connect.php:275
+#: view/modals/modal-disconnect-deactivate-plugin.php:162
+msgid "Disconnected"
+msgstr ""
+
+#: classes/WordPress/Notifications/Dismiss.php:44
+#: classes/WordPress/Notifications/Dismiss.php:66
+#: classes/WordPress/Notifications/Dismiss.php:116
+msgid "You do not have sufficient permissions."
+msgstr ""
+
+#: classes/WordPress/Notifications/Dismiss.php:48
+#: classes/WordPress/Notifications/Dismiss.php:70
+msgid "Missing notification ID."
+msgstr ""
+
+#: classes/WordPress/Notifications/Dismiss.php:93
+#: classes/WordPress/Notifications/Dismiss.php:96
+msgid "Failed to dismiss the notification."
+msgstr ""
+
+#: classes/WordPress/Notifications/Dismiss.php:120
+msgid "Missing plugin."
+msgstr ""
+
+#: classes/WordPress/Notifications/Dismiss.php:125
+msgid "Missing plugin name."
+msgstr ""
+
+#: classes/WordPress/Notifications/Dismiss.php:142
+msgid "Plugin not found in the list of conflicting plugins."
+msgstr ""
+
+#. translators: %s: Name of the plugin that was deactivated
+#: classes/WordPress/Notifications/Dismiss.php:149
+#, php-format
+msgid "%s deactivated successfully."
+msgstr ""
+
+#: classes/WordPress/Notifications/Dismiss.php:151
+msgid "Failed to deactivate the plugin."
+msgstr ""
+
+#. translators: %s: Name of the plugin
+#: classes/WordPress/Notifications/Dismiss.php:155
+#, php-format
+msgid "%s is not active."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:62
+msgid "Connect your website to enable NitroPack's optimizations"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:63
+msgid "Connect your website"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:180
+msgid "NitroPack upgraded to 1.3"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:181
+msgid "Your new version of NitroPack has a new better way of recaching updated content. However, it is incompatible with the page relationships built by your previous version. Please invalidate your cache manually one-time so that content updates start working with the updated logic."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:287
+msgid "Please follow the instructions in order to make sure that everything works correctly."
+msgstr ""
+
+#. translators: %s: Name of the hosting provider
+#: classes/WordPress/Notifications/Notifications.php:289
+#, php-format
+msgid "It looks like you are hosted on %s"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:290
+msgid "Read Instructions"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:307
+msgid "Your <strong>account</strong>, <strong>cart</strong>, and <strong>checkout</strong> pages are automatically excluded from optimization."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:309
+msgid "WooCommerce detected"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:486
+msgid "Some of its features overlap with NitroPack's optimizations which could lead to issues. We recommend disabling it to avoid potential conflicts."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:508
+msgid "Residual cache files"
+msgstr ""
+
+#. translators: %s: Name of the plugin that left residual cache files
+#: classes/WordPress/Notifications/Notifications.php:510
+#, php-format
+msgid "We found residual cache files from %s. These files can interfere with the caching process and must be deleted."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:511
+msgid "Delete now"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:529
+msgid "File advanced-cache.php cannot be created"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:563
+msgid "File advanced-cache.php re-installed"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:564
+msgid "The file /wp-content/advanced-cache.php was either missing or not the one generated by NitroPack. NitroPack re-installed its version of the file, so it can function properly. Possibly, there is another active page caching plugin in your system. For correct operation, please deactivate any other page caching plugins."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:565
+msgid "Plugins page"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:580
+#: classes/WordPress/Notifications/Notifications.php:661
+#: classes/WordPress/Notifications/Notifications.php:672
+msgid "Please make sure that the /wp-content/ directory is writable and refresh this page."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:588
+msgid "The file /wp-content/advanced-cache.php cannot be created because a conflicting plugin is active. Please make sure to disable all conflicting plugins."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:596
+msgid "The file /wp-content/advanced-cache.php cannot be created. Please make sure that the /wp-content/ directory is writable and refresh this page."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:629
+msgid "Constant WP_CACHE not enabled"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:630
+msgid "Please go to your FlyWheel control panel and enable this setting."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:637
+msgid "Constant WP_CACHE cannot be set"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:638
+msgid "This can lead to slower cache delivery. Please make sure that the /wp-config.php file is writable and refresh this page."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:660
+msgid "NitroPack data directory cannot be created"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:671
+msgid "NitroPack plugin data directory cannot be created"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:691
+msgid "Plugins activity"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:692
+msgid "It seems plugins have been activated, deactivated or updated. It is recommended that you purge the cache to reflect the latest changes."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:693
+#: classes/WordPress/Notifications/Notifications.php:991
+#: classes/WordPress/Settings/Components.php:148
+#: classes/WordPress/Settings/Components.php:150
+msgid "Dismiss"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:710
+msgid "Visitors are accessing your unoptimized pages. Make sure to disable it once you are done testing."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:716
+msgid "Test Mode Enabled"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:735
+msgid "LiteSpeed configuration needed"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:736
+msgid "NitroPack is optimizing your pages but it can't set up the caching rules your LiteSpeed server needs. Your site will work but it will be slower than it should be. Make .htaccess writable and reload this page to fix it."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:768
+msgid "NitroPack static config file cannot be created"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:769
+#: classes/WordPress/Notifications/Notifications.php:904
+msgid "Please make sure that the /wp-content/config-nitropack/ directory is writable and refresh this page."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:782
+#: classes/WordPress/Notifications/Notifications.php:903
+msgid "NitroPack static config file cannot be updated"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:783
+msgid "Please make sure that the /wp-content/config-[hash]-nitropack/ directory is writable and refresh this page."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:804
+msgid "Unable to configure webhooks"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:805
+msgid "This can impact the stability of the plugin. Please disconnect and connect again in order to retry configuring the webhooks."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:933
+msgid "Connection problems detected"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:934
+msgid "Most likely you have used the same API credentials to connect another website (e.g. dev or staging). Click to restore the connection to this site."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:958
+msgid "The .htaccess file cannot be modified"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:959
+msgid "Please make sure that it is writable and refresh this page."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:975
+msgid "Cache By Device Type is not active"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:976
+msgid "It seems Cache By Device Type is not active with the Cloudflare APO. It is recommended that you enable it for a more optimized experience."
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:989
+msgid "Wordfence firewall updated"
+msgstr ""
+
+#: classes/WordPress/Notifications/Notifications.php:990
+msgid "To make sure NitroPack works properly with Wordfence, we've added our servers to its firewall allowlist. You can review the entries under Wordfence > Firewall > Allowlisted IPs."
+msgstr ""
+
+#: classes/WordPress/Settings/AbilitiesAPI.php:46
+msgid "AI Agent Access"
+msgstr ""
+
+#: classes/WordPress/Settings/AbilitiesAPI.php:47
+msgid "Allow AI agents to read and manage NitroPack settings on this site."
+msgstr ""
+
+#: classes/WordPress/Settings/AbilitiesAPI.php:49
+#: classes/WordPress/Settings/CacheWarmup.php:275
+#: classes/WordPress/Settings/HTMLCompression.php:134
+#: classes/WordPress/Settings/Logger.php:46
+#: classes/WordPress/Settings/TestMode.php:142
+msgid "Learn more"
+msgstr ""
+
+#: classes/WordPress/Settings/AutoPurge.php:46
+msgid "Purge cache"
+msgstr ""
+
+#: classes/WordPress/Settings/AutoPurge.php:47
+msgid "Purge affected cache when content is updated or published"
+msgstr ""
+
+#: classes/WordPress/Settings/BeaverBuilder.php:50
+msgid "Sync NitroPack Purge with Beaver Builder"
+msgstr ""
+
+#: classes/WordPress/Settings/BeaverBuilder.php:53
+msgid "When Beaver Builder cache is purged, NitroPack will perform a full cache purge keeping your site's content up-to-date."
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:33
+msgid "Cache warmup skipped."
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:57
+msgid "Cache warmup has been enabled successfully!"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:63
+msgid "There was an error while enabling the cache warmup!"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:87
+msgid "Cache warmup has been disabled successfully!"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:92
+msgid "There was an error while disabling the cache warmup!"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:111
+msgid "Success! Cache warmup has been started successfully!"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:120
+msgid "Error! There was an error while starting the cache warmup!"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:135
+msgid "Warmup estimation failed."
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:174
+msgid "Invalid estimation ID!"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:209
+msgid "Cache warmup has been estimated successfully."
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:213
+msgid "We could not find any links for warming up on your home page."
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:216
+msgid "Warmup estimation failed. Please try again or contact support if the issue persists"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:231
+#: classes/WordPress/Settings/CacheWarmup.php:244
+msgid "Error! There was an error while fetching warmup stats!"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:263
+#: view/modals/modal-cache-warmup.php:18
+msgid "Cache warmup"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:264
+msgid "Recommended"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:273
+msgid "Automatically pre-caches your website's page content"
+msgstr ""
+
+#: classes/WordPress/Settings/CacheWarmup.php:285
+msgid "Loading cache warmup status"
+msgstr ""
+
+#: classes/WordPress/Settings/CartCache.php:100
+msgid "Cart cache"
+msgstr ""
+
+#: classes/WordPress/Settings/CartCache.php:102
+msgid "Your visitors will enjoy full site speed while browsing with items in cart. Fully optimized page cache will be served."
+msgstr ""
+
+#: classes/WordPress/Settings/CartCache.php:127
+msgid "This feature is available on Plus plan and above."
+msgstr ""
+
+#: classes/WordPress/Settings/CartCache.php:129
+#: classes/WordPress/Settings/OptimizationLevel.php:231
+msgid "Upgrade here"
+msgstr ""
+
+#: classes/WordPress/Settings/CPTOptimization.php:249
+msgid "Page optimization"
+msgstr ""
+
+#: classes/WordPress/Settings/CPTOptimization.php:250
+msgid "Select what post/page types get optimized"
+msgstr ""
+
+#: classes/WordPress/Settings/DiviCssToHead.php:83
+msgid "Divi - Move inline CSS to head"
+msgstr ""
+
+#: classes/WordPress/Settings/DiviCssToHead.php:85
+msgid "Moves the inline styles Divi prints before the closing body tag into the head, which prevents layout shifts on pages without a generated Divi CSS file."
+msgstr ""
+
+#: classes/WordPress/Settings/EditorClearCache.php:49
+msgid "Allow Editors to purge cache"
+msgstr ""
+
+#: classes/WordPress/Settings/EditorClearCache.php:52
+msgid "Give Editors the right to purge cache when content is updated."
+msgstr ""
+
+#: classes/WordPress/Settings/GravityForms.php:63
+msgid "Gravity Forms - Honeypot"
+msgstr ""
+
+#: classes/WordPress/Settings/GravityForms.php:65
+msgid "Loads Gravity Forms asynchronously via AJAX to ensure honeypot spam protection works correctly."
+msgstr ""
+
+#: classes/WordPress/Settings/HTMLCompression.php:129
+msgid "HTML Compression"
+msgstr ""
+
+#: classes/WordPress/Settings/HTMLCompression.php:132
+msgid "Compressing the structure of your HTML, ensures faster page rendering and an optimized browsing experience for your users."
+msgstr ""
+
+#: classes/WordPress/Settings/HTMLCompression.php:143
+msgid "Run compression test"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:43
+msgid "Generate Log File"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:44
+msgid "Logs keep track of what is happening on your site—like when plugins are installed, posts are published, or something goes wrong. They're great for finding and fixing tricky problems, especially with our support's help. Logs are saved for up to 14 days."
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:55
+msgid "Select log level"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:59
+msgid "Minimal (Errors Only)"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:59
+msgid "Perfect for live websites where you can quickly spot and address serious issues without unnecessary noise."
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:60
+msgid "Moderate (Errors & Actions)"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:60
+msgid "Best used during site maintenance or troubleshooting to get a clearer view of your site's activities."
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:61
+msgid "Detailed (Errors, Actions & Full Details)"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:61
+msgid "Great when debugging issues with our support team. Avoid using it constantly as it is very detailed and may fill up quickly."
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:69
+msgid "Log Name"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:70
+msgid "File size"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:71
+msgid "Date added"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:107
+#: classes/WordPress/Settings/Logger.php:110
+msgid "No error logs yet."
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:123
+msgid "Download all logs"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:124
+#, php-format
+msgid "Download usage for %1$s - %2$s"
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:150
+msgid "Bulk log downloads aren't available because the PHP ext-zip isn't enabled. Contact your hosting provider or download files individually."
+msgstr ""
+
+#: classes/WordPress/Settings/Logger.php:339
+msgid "Log file not found."
+msgstr ""
+
+#: classes/WordPress/Settings/OptimizationLevel.php:167
+msgid "Optimization mode"
+msgstr ""
+
+#: classes/WordPress/Settings/OptimizationLevel.php:171
+msgid "Select from our range of predefined optimization modes to boost your site's performance."
+msgstr ""
+
+#: classes/WordPress/Settings/OptimizationLevel.php:229
+msgid "Ludicrous mode available on <b>Starter</b> Plan."
+msgstr ""
+
+#: classes/WordPress/Settings/OptimizationLevel.php:256
+msgid "Activated when manual setups are made. Ideal for advanced NitroPack optimizations."
+msgstr ""
+
+#: classes/WordPress/Settings/OptimizationLevel.php:263
+msgid "Which optimization mode to choose?"
+msgstr ""
+
+#: classes/WordPress/Settings/OptimizationLevel.php:265
+#: classes/WordPress/Settings/OptimizationLevel.php:281
+msgid "See modes comparison"
+msgstr ""
+
+#: classes/WordPress/Settings/OptimizationLevel.php:279
+msgid "Optimization modes"
+msgstr ""
+
+#: classes/WordPress/Settings/OptimizationLevel.php:316
+msgid "Available on Starter"
+msgstr ""
+
+#: classes/WordPress/Settings/OptimizationLevel.php:336
+msgid "Upgrade plan"
+msgstr ""
+
+#: classes/WordPress/Settings/Optimizations.php:64
+msgid "Optimized pages"
+msgstr ""
+
+#: classes/WordPress/Settings/Optimizations.php:69
+msgid "Processing"
+msgstr ""
+
+#: classes/WordPress/Settings/Optimizations.php:71
+msgid "page(s) in the background"
+msgstr ""
+
+#: classes/WordPress/Settings/Optimizations.php:79
+msgid "Last cache purge"
+msgstr ""
+
+#: classes/WordPress/Settings/Optimizations.php:81
+msgid "Reason"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:52
+#: classes/WordPress/Settings/PurgeCache.php:156
+msgid "Success! Cache has been purged successfully!"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:61
+#: classes/WordPress/Settings/PurgeCache.php:110
+#: classes/WordPress/Settings/PurgeCache.php:166
+msgid "Error! There was an error and the cache was not purged!"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:77
+msgid "Cache has been invalidated successfully!"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:87
+msgid "There was an error and the cache was not invalidated!"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:102
+msgid "Cache has been purged successfully!"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:201
+msgid "Success! Cache has been invalidated successfully!"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:211
+msgid "Error! There was an error and the cache was not invalidated!"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:229
+msgid "Success! The residual cache has been cleared successfully!"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:235
+msgid "Error! There was an error clearing the residual cache!"
+msgstr ""
+
+#: classes/WordPress/Settings/PurgeCache.php:296
+msgid "Invalidate Cache"
+msgstr ""
+
+#: classes/WordPress/Settings/Shortcodes.php:130
+msgid "Shortcodes exclusions"
+msgstr ""
+
+#: classes/WordPress/Settings/Shortcodes.php:131
+msgid "Load widgets, feeds, and any shortcode with AJAX to bypass the cache and always show the latest content."
+msgstr ""
+
+#: classes/WordPress/Settings/Shortcodes.php:144
+#: view/modals/modal-unsaved-changes.php:21
+msgid "Save"
+msgstr ""
+
+#: classes/WordPress/Settings/StockRefresh.php:152
+msgid "Real-time Stock Refresh"
+msgstr ""
+
+#: classes/WordPress/Settings/StockRefresh.php:154
+msgid "Keeps product availability accurate by refreshing the cache whenever stock levels change. Best for stores that show stock quantities."
+msgstr ""
+
+#: classes/WordPress/Settings/Subscription.php:53
+msgid "Subscription"
+msgstr ""
+
+#: classes/WordPress/Settings/Subscription.php:66
+msgid "Next reset"
+msgstr ""
+
+#: classes/WordPress/Settings/Subscription.php:70
+msgid "Next billing"
+msgstr ""
+
+#: classes/WordPress/Settings/Subscription.php:74
+msgid "Page views"
+msgstr ""
+
+#. translators: %1$s: current page views, %2$s: maximum page views
+#. translators: %1$s: used CDN bandwidth, %2$s: maximum CDN bandwidth
+#: classes/WordPress/Settings/Subscription.php:78
+#: classes/WordPress/Settings/Subscription.php:87
+#, php-format
+msgid "%1$s out of %2$s"
+msgstr ""
+
+#: classes/WordPress/Settings/Subscription.php:83
+msgid "CDN bandwidth"
+msgstr ""
+
+#: classes/WordPress/Settings/Subscription.php:97
+msgid "You will be notified by email when your website reaches the subscription resource limits."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:63
+msgid "Error generating report: "
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:84
+#: classes/WordPress/Settings/SystemReport.php:104
+#: classes/WordPress/Settings/SystemReport.php:105
+#: classes/WordPress/Settings/SystemReport.php:179
+msgid "OK"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:84
+msgid "Warning: Webhooks do not match this site"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:89
+msgid "Site config cannot be found, because "
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:106
+msgid "Bad request."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:107
+msgid "Payment required. Please, contact NP support for details."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:108
+msgid "Site disabled. Please, contact NP support for details."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:109
+msgid "URL used for the API poll request returned 404. Please ignore this."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:110
+msgid "Conflict. There is another operation, which prevents accepting optimization requests at the moment. Please, contact NP support for details."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:111
+msgid "Runtime error."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:112
+msgid "Service unavailable."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:113
+msgid "Unknown."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:118
+msgid "NitroPack Diagnostic Agent"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:149
+#: classes/WordPress/Settings/SystemReport.php:161
+msgid "Error: Cannot get an SDK instance"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:156
+msgid "Error: "
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:162
+#: classes/WordPress/Settings/SystemReport.php:253
+msgid "Undefined"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:170
+msgid "OK for drop-in"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:170
+msgid "Turned off"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:179
+msgid "Warning: \"stream_socket_client\" function is disabled."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:224
+#: classes/WordPress/Settings/SystemReport.php:229
+msgid "Config found, but unable to get contents."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:234
+msgid "Config file not found."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:237
+msgid "Config file constant is not defined."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:265
+msgid " is a file not a directory"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:267
+msgid "Directory not found"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:284
+msgid "None detected"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:298
+msgid "Not found"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:309
+msgid "Include NitroPack info (version, methods, environment)"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:316
+msgid "Include active plugins list"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:323
+msgid "Include conflicting plugins list"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:330
+msgid "Include plugin config"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:337
+msgid "Include directory status"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:354
+msgid "System Info Report"
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:355
+msgid "This report gives a clear picture of how NitroPack is set up on your site. It checks for anything that might cause problems, like plugins that don’t work well with NitroPack or server issues. If something isn’t working as expected, share this report with support to help them fix it quickly."
+msgstr ""
+
+#: classes/WordPress/Settings/SystemReport.php:373
+msgid "Customize Report"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:57
+msgid "Error! There was an SDK error while fetching status of safe mode!"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:139
+msgid "Test Mode"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:140
+msgid "Test NitroPack's features without affecting your visitors' experience"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:152
+msgid "Loading test mode status"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:165
+msgid "Enable Test Mode"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:166
+msgid "When you enable Test Mode, we disable all NitroPack’s optimizations and your site visitors are accessing your regular, unoptimized URLs."
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:167
+msgid "To view how a NitroPack optimised page will load and behave simply append <b>?testnitro=1</b> to any URL (e.g. https://yourwebsite.com/?testnitro=1)"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:168
+msgid "This allows you to assess and fine-tune NitroPack’s performance before implementing optimizations site-wide."
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:169
+#: view/modals/modal-cache-warmup.php:25
+#: view/modals/modal-not-optimized-CPT.php:50
+#: view/modals/modal-optimization-mode.php:20
+#: view/modals/modal-plugin-deactivate.php:28
+#: view/modals/modal-test-mode.php:24
+msgid "Cancel"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:170
+#: view/modals/modal-cache-warmup.php:27
+#: view/modals/modal-test-mode.php:26
+msgid "Enable"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:172
+msgid "Purge cache after disabling Test Mode"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:173
+msgid "If you have made changes to NitroPack configuration or your website while you were using test mode, we recommend you to purge your cache. In this way we will update NitroPack cache with your recent changes."
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:174
+#: view/modals/modal-purge-cache.php:20
+msgid "I will do it later"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:175
+#: view/modals/modal-purge-cache.php:21
+msgid "Purge cache now"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:177
+#: classes/WordPress/Settings/TestMode.php:178
+msgid "Test Mode is already on so your visitors are browsing without NitroPack's optimizations. Open a private window to see what they see. If the issue is no longer reproducible, reach out to support"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:179
+msgid "Test Mode is already active. Your visitors are seeing your site without NitroPack's optimizations, so you can make changes safely."
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:181
+#: classes/WordPress/Settings/TestMode.php:182
+#: view/modals/modal-disconnect-deactivate-plugin.php:13
+msgid "Enable Test Mode to check if NitroPack is causing it. If it is, our team can help."
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:183
+#: view/modals/modal-disconnect-deactivate-plugin.php:36
+msgid "Your site may need a different configuration. Our team can take a look and optimize it for you."
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:184
+#: view/modals/modal-disconnect-deactivate-plugin.php:16
+msgid "Enable Test Mode to serve your original site to visitors while you do maintenance. You can switch back with one click."
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:185
+#, php-format
+msgid "No problem. You can %s anytime from the plugin settings."
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:186
+#: view/modals/modal-disconnect-deactivate-plugin.php:52
+msgid "We'd love to learn from this. Which plugin are you switching to?"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:187
+#: view/modals/modal-disconnect-deactivate-plugin.php:68
+msgid "Is there anything we can improve?"
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:189
+#: classes/WordPress/Settings/TestMode.php:190
+#: view/modals/modal-disconnect-deactivate-plugin.php:14
+msgid "NitroPack is disconnected so Test Mode is not available. If you think NitroPack was causing this, our support team can help you get back up and running with a working configuration."
+msgstr ""
+
+#: classes/WordPress/Settings/TestMode.php:191
+#: view/modals/modal-disconnect-deactivate-plugin.php:17
+msgid "NitroPack is already disconnected so your visitors are seeing your site without optimizations. You can make your changes safely."
+msgstr ""
+
+#: classes/WordPress/Webhooks.php:185
+msgid "Connection reconfigured successfully"
+msgstr ""
+
+#: classes/WordPress/Webhooks.php:188
+msgid "Webhook Error: "
+msgstr ""
+
+#: classes/WordPress/Webhooks.php:192
+msgid "Incomplete site config. Please reinstall the plugin!"
+msgstr ""
+
+#: view/connect-oneclick.php:5
+msgid "Plugin activation"
+msgstr ""
+
+#: view/connect-oneclick.php:6
+msgid "Connect to NitroPack account"
+msgstr ""
+
+#: view/connect-oneclick.php:18
+msgid "Welcome to NitroPack by WP Engine"
+msgstr ""
+
+#: view/connect-oneclick.php:19
+msgid "Powered by NitroPack by WP Engine"
+msgstr ""
+
+#: view/connect-oneclick.php:26
+msgid "Connect to NitroPack"
+msgstr ""
+
+#: view/connect-oneclick.php:29
+msgid "In order to connect NitroPack with WordPress, you need to visit the NitroPack add-on page in the WP Engine Portal."
+msgstr ""
+
+#: view/connect-oneclick.php:38
+msgid "All set!"
+msgstr ""
+
+#: view/connect-oneclick.php:39
+msgid "Your setup is complete – you're all set to experience a seamless journey ahead."
+msgstr ""
+
+#: view/connect.php:9
+msgid "Step 1/3"
+msgstr ""
+
+#: view/connect.php:12
+msgid "Connect NitroPack to your WordPress site"
+msgstr ""
+
+#: view/connect.php:13
+msgid "You're just one click away from connecting NitroPack to your site."
+msgstr ""
+
+#: view/connect.php:19
+msgid "API key"
+msgstr ""
+
+#: view/connect.php:25
+msgid "API Key is a unique alphanumeric identifier assigned to each website using NitroPack."
+msgstr ""
+
+#: view/connect.php:31
+msgid "API key "
+msgstr ""
+
+#: view/connect.php:35
+#: view/connect.php:49
+msgid "API secret key"
+msgstr ""
+
+#: view/connect.php:42
+msgid "Site secret is a confidential alphanumeric key associated with your website, designed to ensure secure communication between NitroPack and your site."
+msgstr ""
+
+#: view/connect.php:51
+msgid "Learn where to find your site's API details"
+msgstr ""
+
+#: view/connect.php:53
+msgid "here"
+msgstr ""
+
+#: view/connect.php:61
+msgid "Connect NitroPack"
+msgstr ""
+
+#: view/connect.php:64
+msgid "Having trouble connecting? Explore our <a href=\"#\" class=\"btn-manual-connect\">manual connect</a> option, browse our <a href=\"https://support.nitropack.io/en/collections/6175768-nitropack-for-wordpress-and-woocommerce\" target=\"_blank\">FAQ section</a>, or reach out to our <a href=\"https://support.nitropack.io/en/\" target=\"_blank\">support team</a>."
+msgstr ""
+
+#: view/connect.php:66
+msgid "Or"
+msgstr ""
+
+#: view/connect.php:67
+msgid "connect automatically"
+msgstr ""
+
+#: view/connect.php:139
+msgid "Api details verification failed! Please check whether you entered correct details."
+msgstr ""
+
+#: view/dashboard-oneclick.php:19
+#: view/dashboard.php:19
+msgid "NitroPack failed to connect correctly"
+msgstr ""
+
+#: view/dashboard-oneclick.php:23
+#: view/dashboard.php:23
+msgid "This usually happens when the plugin is installed and the connection process is started, but for some reason the connection process is not completed."
+msgstr ""
+
+#: view/dashboard-oneclick.php:24
+#: view/dashboard.php:24
+msgid "Please disconnect and re-connect the plugin again and make sure your API key is correct and the site is connected in"
+msgstr ""
+
+#: view/dashboard-oneclick.php:27
+#: view/dashboard.php:27
+msgid "If the issue persists, please contact our support team."
+msgstr ""
+
+#: view/dashboard-oneclick.php:30
+#: view/dashboard.php:30
+msgid "Disconnect NitroPack"
+msgstr ""
+
+#: view/dashboard-oneclick.php:54
+#: view/dashboard.php:107
+msgid "Automated Behavior"
+msgstr ""
+
+#: view/dashboard-oneclick.php:68
+#: view/dashboard.php:120
+msgid "Exclusions"
+msgstr ""
+
+#: view/dashboard-oneclick.php:82
+#: view/dashboard.php:138
+msgid "Basic Settings"
+msgstr ""
+
+#: view/dashboard.php:50
+#: view/preview-site.php:20
+msgid "Step"
+msgstr ""
+
+#: view/dashboard.php:53
+msgid "Enable proactive optimizations"
+msgstr ""
+
+#: view/dashboard.php:55
+msgid "Turn on Cache Warmup so NitroPack can start optimizing your pages immediately, without waiting for traffic. This guarantees a fast site for every visitor right from the start."
+msgstr ""
+
+#: view/dashboard.php:60
+msgid "Enable Cache Warmup"
+msgstr ""
+
+#: view/dashboard.php:61
+msgid "Skip"
+msgstr ""
+
+#: view/dashboard.php:70
+msgid "Customize NitroPack's Optimization Settings in Your Account"
+msgstr ""
+
+#: view/dashboard.php:77
+msgid "You can further configure how NitroPack's optimization behaves through your account."
+msgstr ""
+
+#: view/dashboard.php:161
+msgid "Disconnect NitroPack plugin"
+msgstr ""
+
+#: view/modals/modal-cache-warmup.php:14
+#: view/modals/modal-modes.php:97
+#: view/modals/modal-optimization-mode.php:10
+#: view/modals/modal-plugin-deactivate.php:13
+#: view/modals/modal-purge-cache.php:10
+#: view/modals/modal-test-mode.php:14
+#: view/modals/modal-unsaved-changes.php:10
+msgid "Close modal"
+msgstr ""
+
+#: view/modals/modal-cache-warmup.php:19
+msgid "Automatically re-optimizes purged/invalidated pages."
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:19
+msgid "I just want to deactivate"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:20
+msgid "I just want to disconnect"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:23
+msgid "My site doesn't look right"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:29
+msgid "Something on my site stopped working"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:35
+msgid "I don't see a difference in speed"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:41
+msgid "I'm doing site maintenance"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:47
+#, php-format
+msgid "No problem. You can %s anytime from the Plugins page."
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:47
+msgid "reactivate"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:47
+msgid "reconnect"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:51
+msgid "I'm moving to a different plugin"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:57
+msgid "Plugin name (optional)"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:62
+#: view/modals/modal-disconnect-deactivate-plugin.php:73
+msgid "Anything we could have done better (optional)"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:67
+msgid "Something else"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:79
+msgid "Are you sure you want to deactivate NitroPack?"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:79
+msgid "Are you sure you want to disconnect NitroPack?"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:80
+msgid "Deactivating NitroPack will pause your optimizations and speed gains. Please let us know why you're deactivating."
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:80
+msgid "Disconnecting NitroPack will delete your page optimizations, potentially slowing down your website and worsening the user experience."
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:146
+#: view/modals/modal-disconnect-deactivate-plugin.php:150
+msgid "Enable test mode"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:147
+msgid "Enabling Test mode..."
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:148
+msgid "Test Mode enabled"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:154
+#: view/modals/modal-processing-html-error.php:35
+msgid "Contact Support"
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:161
+msgid "Deactivating..."
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:161
+msgid "Disconnecting..."
+msgstr ""
+
+#: view/modals/modal-disconnect-deactivate-plugin.php:162
+msgid "Deactivated"
+msgstr ""
+
+#: view/modals/modal-go-live.php:16
+msgid "Final check before going live"
+msgstr ""
+
+#: view/modals/modal-go-live.php:21
+msgid "This is your last chance to preview how the <span class=\"active-mode\">Ludicrous</span> Mode looks on your site. A quick check ensures that NitroPack's optimizations work perfectly for all your visitors."
+msgstr ""
+
+#: view/modals/modal-go-live.php:26
+#: view/preview-site.php:41
+msgid "Preview Home Page"
+msgstr ""
+
+#: view/modals/modal-go-live.php:36
+#: view/preview-site.php:51
+msgid "Go live"
+msgstr ""
+
+#: view/modals/modal-modes.php:15
+msgid "Add HTML preconnects"
+msgstr ""
+
+#: view/modals/modal-modes.php:18
+msgid "Minify resources"
+msgstr ""
+
+#: view/modals/modal-modes.php:21
+msgid "Combine JavaScript"
+msgstr ""
+
+#: view/modals/modal-modes.php:24
+msgid "Combine CSS"
+msgstr ""
+
+#: view/modals/modal-modes.php:27
+msgid "Merge screen and all media styles"
+msgstr ""
+
+#: view/modals/modal-modes.php:30
+msgid "Generate critical CSS"
+msgstr ""
+
+#: view/modals/modal-modes.php:33
+msgid "Remove render-blocking resources"
+msgstr ""
+
+#: view/modals/modal-modes.php:36
+msgid "Use resource loader script"
+msgstr ""
+
+#: view/modals/modal-modes.php:39
+msgid "Delay loading of non-critical resources"
+msgstr ""
+
+#: view/modals/modal-modes.php:42
+msgid "Resource loading strategy"
+msgstr ""
+
+#: view/modals/modal-modes.php:45
+msgid "Images lazy-loading"
+msgstr ""
+
+#: view/modals/modal-modes.php:48
+msgid "Size images preemtively"
+msgstr ""
+
+#: view/modals/modal-modes.php:51
+msgid "iFrames lazy load"
+msgstr ""
+
+#: view/modals/modal-modes.php:54
+msgid "Image optimization"
+msgstr ""
+
+#: view/modals/modal-modes.php:57
+msgid "Image quality"
+msgstr ""
+
+#: view/modals/modal-modes.php:60
+msgid "Animated image optimization"
+msgstr ""
+
+#: view/modals/modal-modes.php:63
+msgid "Adaptive image sizing"
+msgstr ""
+
+#: view/modals/modal-modes.php:66
+msgid "Override font rendering behavior"
+msgstr ""
+
+#: view/modals/modal-modes.php:69
+msgid "Font-display value"
+msgstr ""
+
+#: view/modals/modal-modes.php:72
+msgid "Font loading"
+msgstr ""
+
+#: view/modals/modal-modes.php:75
+msgid "Font compression"
+msgstr ""
+
+#: view/modals/modal-modes.php:78
+msgid "Instant cache reoptimize"
+msgstr ""
+
+#: view/modals/modal-modes.php:81
+msgid "Dynamic queue"
+msgstr ""
+
+#: view/modals/modal-modes.php:90
+msgid "Modes comparison"
+msgstr ""
+
+#: view/modals/modal-modes.php:174
+#: view/modals/modal-posttypes.php:68
+msgid "Close"
+msgstr ""
+
+#: view/modals/modal-not-optimized-CPT.php:7
+msgid "Optimization Opportunity"
+msgstr ""
+
+#: view/modals/modal-not-optimized-CPT.php:8
+msgid "Some of your existing post types and taxonomies are not optimized which might slow down your site. To improve performance, please review the list below and select the ones you want to optimize."
+msgstr ""
+
+#: view/modals/modal-not-optimized-CPT.php:47
+msgid "Going forward, new post types and taxonomies will be auto optimized and this message won't appear again."
+msgstr ""
+
+#: view/modals/modal-not-optimized-CPT.php:51
+msgid "Optimize selected"
+msgstr ""
+
+#: view/modals/modal-optimization-mode.php:13
+msgid "Change optimization mode?"
+msgstr ""
+
+#: view/modals/modal-optimization-mode.php:17
+msgid "This action will change some of your current settings with the predefined of the selected mode."
+msgstr ""
+
+#: view/modals/modal-optimization-mode.php:21
+msgid "Switch mode"
+msgstr ""
+
+#: view/modals/modal-plugin-deactivate.php:17
+#: view/modals/modal-plugin-deactivate.php:30
+msgid "Deactivate"
+msgstr ""
+
+#: view/modals/modal-plugin-deactivate.php:22
+msgid "This will turn it off to help avoid conflicts with NitroPack. You can turn it back on anytime from the Plugins page."
+msgstr ""
+
+#: view/modals/modal-plugin-deactivate.php:82
+msgid "Deactivating "
+msgstr ""
+
+#: view/modals/modal-posttypes.php:13
+msgid "Configure post types"
+msgstr ""
+
+#: view/modals/modal-posttypes.php:14
+msgid "Configure post types that can be optimized"
+msgstr ""
+
+#: view/modals/modal-posttypes.php:72
+msgid "Save Changes"
+msgstr ""
+
+#: view/modals/modal-processing-html-error.php:24
+msgid "The preview couldn't be generated"
+msgstr ""
+
+#: view/modals/modal-processing-html-error.php:29
+msgid "We were unable to generate the optimized preview of your home page."
+msgstr ""
+
+#: view/modals/modal-processing-html-error.php:30
+msgid "Please try again, or let our support team look into it for you."
+msgstr ""
+
+#: view/modals/modal-processing-html-error.php:34
+msgid "Try again"
+msgstr ""
+
+#: view/modals/modal-processing-html-success.php:2
+msgid "NitroPack has successfully optimized your home page"
+msgstr ""
+
+#: view/modals/modal-processing-html-success.php:32
+msgid "Continue"
+msgstr ""
+
+#: view/modals/modal-processing-html-success.php:37
+msgid "NitroPack badge was added to your site's footer as part of the Free plan"
+msgstr ""
+
+#: view/modals/modal-processing-html-success.php:41
+msgid "optimized by"
+msgstr ""
+
+#: view/modals/modal-processing-html-success.php:46
+msgid "Automated page speed optimizations for fast site performance"
+msgstr ""
+
+#: view/modals/modal-processing-html.php:2
+msgid "Optimizing your home page"
+msgstr ""
+
+#: view/modals/modal-processing-html.php:25
+msgid "This may take up to 1 minute ..."
+msgstr ""
+
+#: view/modals/modal-purge-cache.php:13
+msgid "Are you sure you want to purge your cache?"
+msgstr ""
+
+#: view/modals/modal-purge-cache.php:17
+msgid "It will take us a few minutes to re-optimize all your pages and start serving optimized content to your visitors."
+msgstr ""
+
+#: view/modals/modal-test-mode.php:18
+msgid "Enable Test Mode?"
+msgstr ""
+
+#: view/modals/modal-unsaved-changes.php:13
+msgid "You have unsaved changes."
+msgstr ""
+
+#: view/modals/modal-unsaved-changes.php:14
+msgid "Are you sure you want to leave this page?"
+msgstr ""
+
+#: view/modals/modal-unsaved-changes.php:20
+msgid "Leave"
+msgstr ""
+
+#: view/oneclick.php:13
+msgid "NitroPack OneClick™"
+msgstr ""
+
+#: view/preview-site.php:23
+msgid "Preview your site and go live"
+msgstr ""
+
+#: view/preview-site.php:25
+#, php-format
+msgid "We've activated <span class=\"active-mode\">%1$s</span> mode on your home page in a safe testing environment, so changes are visible only to you. Take a moment to:"
+msgstr ""
+
+#: view/preview-site.php:28
+msgid "<b>Preview</b> the newly optimized version and give it your final approval"
+msgstr ""
+
+#: view/preview-site.php:30
+msgid "Click \"<b>Go live</b>\" to launch the faster version for all your visitors"
+msgstr ""
+
+#: view/preview-site.php:33
+msgid "If you'd like to try a different balance of settings, switch to another Optimization mode and repeat the preview process."
+msgstr ""
+
+#: view/preview-site.php:58
+#, php-format
+msgid "Need help? <a href=\"%1$s\" target=\"_blank\">Visit our Help Center</a> or contact our <a href=\"%2$s\">Support team</a>."
+msgstr ""

@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "power-chatbot/embedded-chatbot",
+	"version": "0.1.0",
+	"title": "AI Chatbot",
+	"category": "power",
+	"description": "Renders the AI Chatbot inline in the page. Only active when the Embedded Block layout is selected in the AI Chatbot settings.",
+	"keywords": ["chatbot", "ai", "power"],
+	"textdomain": "wpe-ai-chatbot",
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"],
+		"multiple": false
+	},
+	"style": "file:./style.css"
+}

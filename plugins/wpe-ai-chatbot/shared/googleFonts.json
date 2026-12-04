@@ -1,0 +1,893 @@
+[
+	{
+		"family": "Abril Fatface",
+		"category": "sans-serif",
+		"weights": [
+			400
+		]
+	},
+	{
+		"family": "Alegreya",
+		"category": "serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Alegreya Sans",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			300,
+			400,
+			500,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Archivo Narrow",
+		"category": "sans-serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Azeret Mono",
+		"category": "monospace",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Bad Script",
+		"category": "sans-serif",
+		"weights": [
+			400
+		]
+	},
+	{
+		"family": "BioRhyme",
+		"category": "serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Bitter",
+		"category": "serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Cardo",
+		"category": "serif",
+		"weights": [
+			400,
+			700
+		]
+	},
+	{
+		"family": "Chivo",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Comic Neue",
+		"category": "sans-serif",
+		"weights": [
+			300,
+			400,
+			700
+		]
+	},
+	{
+		"family": "Cormorant",
+		"category": "serif",
+		"weights": [
+			300,
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Dancing Script",
+		"category": "sans-serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "DM Sans",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "DM Serif Display",
+		"category": "serif",
+		"weights": [
+			400
+		]
+	},
+	{
+		"family": "DM Serif Text",
+		"category": "serif",
+		"weights": [
+			400
+		]
+	},
+	{
+		"family": "Eczar",
+		"category": "serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Familjen Grotesk",
+		"category": "sans-serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Fira Sans",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Fraunces",
+		"category": "serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "IBM Plex Sans",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Inconsolata",
+		"category": "monospace",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Inknut Antiqua",
+		"category": "serif",
+		"weights": [
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Inter",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Josefin Sans",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Josefin Slab",
+		"category": "serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Karla",
+		"category": "sans-serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Lato",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			300,
+			400,
+			700,
+			900
+		]
+	},
+	{
+		"family": "Libre Baskerville",
+		"category": "serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Libre Franklin",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Literata",
+		"category": "serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Lora",
+		"category": "serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Manrope",
+		"category": "sans-serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Merriweather",
+		"category": "serif",
+		"weights": [
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Montserrat",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Mukta",
+		"category": "sans-serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Neuton",
+		"category": "serif",
+		"weights": [
+			200,
+			300,
+			400,
+			700,
+			800
+		]
+	},
+	{
+		"family": "New Rocker",
+		"category": "sans-serif",
+		"weights": [
+			400
+		]
+	},
+	{
+		"family": "Newsreader",
+		"category": "serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Noto Sans JP",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Nunito",
+		"category": "sans-serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Nunito Sans",
+		"category": "sans-serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Old Standard TT",
+		"category": "serif",
+		"weights": [
+			400,
+			700
+		]
+	},
+	{
+		"family": "Open Sans",
+		"category": "sans-serif",
+		"weights": [
+			300,
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Oswald",
+		"category": "sans-serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Outfit",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Overpass",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Playfair Display",
+		"category": "serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Plus Jakarta Sans",
+		"category": "sans-serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Poppins",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Proza Libre",
+		"category": "sans-serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "PT Sans",
+		"category": "sans-serif",
+		"weights": [
+			400,
+			700
+		]
+	},
+	{
+		"family": "PT Serif",
+		"category": "serif",
+		"weights": [
+			400,
+			700
+		]
+	},
+	{
+		"family": "Rajdhani",
+		"category": "sans-serif",
+		"weights": [
+			300,
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Raleway",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Roboto",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Roboto Condensed",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Roboto Mono",
+		"category": "monospace",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Roboto Serif",
+		"category": "serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Roboto Slab",
+		"category": "serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Rubik",
+		"category": "sans-serif",
+		"weights": [
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Sacramento",
+		"category": "sans-serif",
+		"weights": [
+			400
+		]
+	},
+	{
+		"family": "Source Sans 3",
+		"category": "sans-serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Source Serif 4",
+		"category": "serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Space Grotesk",
+		"category": "sans-serif",
+		"weights": [
+			300,
+			400,
+			500,
+			600,
+			700
+		]
+	},
+	{
+		"family": "Space Mono",
+		"category": "monospace",
+		"weights": [
+			400,
+			700
+		]
+	},
+	{
+		"family": "Spectral",
+		"category": "serif",
+		"weights": [
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Syne",
+		"category": "sans-serif",
+		"weights": [
+			400,
+			500,
+			600,
+			700,
+			800
+		]
+	},
+	{
+		"family": "Tangerine",
+		"category": "sans-serif",
+		"weights": [
+			400,
+			700
+		]
+	},
+	{
+		"family": "Ubuntu",
+		"category": "sans-serif",
+		"weights": [
+			300,
+			400,
+			500,
+			700
+		]
+	},
+	{
+		"family": "Ultra",
+		"category": "serif",
+		"weights": [
+			400
+		]
+	},
+	{
+		"family": "UnifrakturMaguntia",
+		"category": "sans-serif",
+		"weights": [
+			400
+		]
+	},
+	{
+		"family": "Varela Round",
+		"category": "sans-serif",
+		"weights": [
+			400
+		]
+	},
+	{
+		"family": "Work Sans",
+		"category": "sans-serif",
+		"weights": [
+			100,
+			200,
+			300,
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	},
+	{
+		"family": "Zilla Slab",
+		"category": "serif",
+		"weights": [
+			300,
+			400,
+			500,
+			600,
+			700
+		]
+	}
+]

@@ -1,0 +1,84 @@
+{
+  "src/stub/stub.ts": {
+    "file": "stub.DSJvHIPo.js",
+    "name": "stub",
+    "src": "src/stub/stub.ts",
+    "isEntry": true
+  },
+  "src/embedded/embedded.ts": {
+    "file": "embedded.Cm_CCdfb.js",
+    "name": "embedded",
+    "src": "src/embedded/embedded.ts",
+    "isEntry": true
+  },
+  "_chatErrorMessages.Cioau9mw.js": {
+    "file": "chatErrorMessages.Cioau9mw.js",
+    "name": "chatErrorMessages",
+    "imports": [
+      "_rolldown-runtime.vfrPO-fZ.js",
+      "_preload-helper.CzIVjdbq.js"
+    ]
+  },
+  "_preload-helper.CzIVjdbq.js": {
+    "file": "preload-helper.CzIVjdbq.js",
+    "name": "preload-helper"
+  },
+  "_rolldown-runtime.vfrPO-fZ.js": {
+    "file": "rolldown-runtime.vfrPO-fZ.js",
+    "name": "rolldown-runtime"
+  },
+  "src/app/adapters/PreviewAdapters.ts": {
+    "file": "PreviewAdapters.mfwarBUp.js",
+    "name": "PreviewAdapters",
+    "src": "src/app/adapters/PreviewAdapters.ts",
+    "isDynamicEntry": true
+  },
+  "src/app/components/Messages/Messages.tsx": {
+    "file": "Messages.AgetgclG.js",
+    "name": "Messages",
+    "src": "src/app/components/Messages/Messages.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime.vfrPO-fZ.js",
+      "_chatErrorMessages.Cioau9mw.js",
+      "_preload-helper.CzIVjdbq.js"
+    ]
+  },
+  "src/app/main.tsx": {
+    "file": "app.BGHJHI0H.js",
+    "name": "app",
+    "src": "src/app/main.tsx",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime.vfrPO-fZ.js",
+      "_chatErrorMessages.Cioau9mw.js",
+      "_preload-helper.CzIVjdbq.js"
+    ],
+    "dynamicImports": [
+      "src/app/components/Messages/Messages.tsx",
+      "src/app/adapters/PreviewAdapters.ts"
+    ]
+  },
+  "src/stub/proactiveBubble.ts": {
+    "file": "proactiveBubble.gqLEi62q.js",
+    "name": "proactiveBubble",
+    "src": "src/stub/proactiveBubble.ts",
+    "isDynamicEntry": true
+  },
+  "src/stub/proactiveLazy.ts": {
+    "file": "proactive.C9q7IC6X.js",
+    "name": "proactive",
+    "src": "src/stub/proactiveLazy.ts",
+    "isEntry": true,
+    "imports": [
+      "_preload-helper.CzIVjdbq.js"
+    ],
+    "dynamicImports": [
+      "src/stub/proactiveBubble.ts"
+    ]
+  },
+  "style.css": {
+    "file": "style.73cojb45.css",
+    "src": "style.css"
+  }
+}

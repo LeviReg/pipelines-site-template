@@ -1,0 +1,18 @@
+/**
+ * WP Engine AI Chatbot — WordPress admin shell overrides.
+ *
+ * @package WPE_AI_Chatbot
+ */
+
+/*
+ * WP core absolutely positions #wpfooter at the bottom of #wpbody. Hide it on
+ * chatbot admin screens. Do not lock overflow on html, body, #wpwrap, or
+ * #wpbody-content — that clips the tab bar and lets the sticky preview escape.
+ */
+.power-chatbot-admin-page #wpfooter {
+	display: none;
+}
+
+.power-chatbot-admin-page #wpbody-content {
+	padding-bottom: 0;
+}
