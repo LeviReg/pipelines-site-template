@@ -86,6 +86,6 @@ main .wp-block-image img,
   object-fit: cover !important;
   border-radius: 50% !important;
   border: 6px solid #1E293B !important;
-  box-shadow: 10px 10px 0px #00A8B5, 0 0 0 6px #FFFDF0 !important;
+  box-shadow: 10px 10px 0px #03b4c1, 0 0 0 6px #FFFDF0 !important;
   background-color: #FFFDF0;
 }
